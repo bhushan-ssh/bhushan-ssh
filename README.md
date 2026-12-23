@@ -90,3 +90,38 @@ Blends XGBoost and CatBoost models using 5-fold cross-validation and non-negativ
 
 ---
 
+## Skills
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,flask,react,vue,js,html,css,mysql,redis,docker,githubactions,pytorch,sklearn,git&perline=15" alt="Python, Django, Flask, React, Vue, JavaScript, HTML, CSS, MySQL, Redis, Docker, GitHub Actions, PyTorch, scikit-learn and Git" />
+</div>
+
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, JavaScript, SQL, Java |
+| **Backend** | Django REST Framework, Flask, REST APIs, SQLAlchemy, Celery, authentication and role-based access |
+| **Frontend** | React, Vue 3, HTML, CSS, Bootstrap |
+| **Databases** | MySQL, SQLite, Redis |
+| **Machine learning** | PyTorch, scikit-learn, Transformers, XGBoost, CatBoost, Pandas, NumPy |
+| **Tools** | Git, GitHub Actions, Docker, Vite, Streamlit, Weights & Biases |
+
+---
+
+## Certifications and problem solving
+
+- **IIT Madras:** Advanced Certificate in Machine Learning & Data Science
+- **IIT Madras:** Advanced Certificate in Programming & Application Development
+- **HackerRank:** SQL (Basic, Intermediate, Advanced) and Java (Basic)
+- **LeetCode:** 110+ data structures and algorithms problems solved
+
+[LeetCode](https://leetcode.com/u/bhushan_ssh/) · [HackerRank](https://www.hackerrank.com/profile/bhushan_ssh) · [Kaggle](https://www.kaggle.com/bhushanssh) · [All certificates](https://portfolio-plum-beta-63.vercel.app/#certifications)
+
+---
+
+<div align="center">
+
+**Have an internship or project in mind?**
+
+[Email me](mailto:bhushan.sonawane.tech@gmail.com) · [Connect on LinkedIn](https://linkedin.com/in/bhushan-ssh) · [See my portfolio](https://portfolio-plum-beta-63.vercel.app/)
+
+</div>
