@@ -1,6 +1,6 @@
 <div align="center">
+  
 # Bhushan Sonawane
-
 <a href="https://portfolio-plum-beta-63.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3F7D3A&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Django+%C2%B7+Flask+%C2%B7+React+%C2%B7+Vue;Data+Science+Student+at+IIT+Madras" alt="Full-stack developer and data science student at IIT Madras" />
 </a>
