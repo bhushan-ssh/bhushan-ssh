@@ -1,5 +1,4 @@
 <div align="center">
-  
 # Bhushan Sonawane
 
 <a href="https://portfolio-plum-beta-63.vercel.app/">
